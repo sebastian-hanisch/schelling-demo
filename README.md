@@ -172,7 +172,7 @@ Alle Zahlen stehen in `tests/test_claims.py`. Messreihen: die zwölf festen Star
 |---|---|---|
 | H1 | Milde Vorlieben erzeugen starke Entmischung, der Anstieg geschieht in Stufen | ✅ τ = 25 %: 58,2 %, τ = 30 %: 75,6 % (Start 49,7 %) |
 | H2 | Ob das Gebiet zur Ruhe kommt, hängt an Zugregel und τ | ✅ „zufrieden“ blockiert ab τ = 60 % (4 von 12) und ab 70 % in allen Läufen; „beliebig“ endet bis 70 %, nicht bei 80 % |
-| H3 | Exakt auf kleinen Gittern stimmen Blockaden und Endwahrscheinlichkeit der Kette mit der Simulation überein | ✅ 3 × 3: 892 von 1680 Belegungen blockiert, P(zufrieden) 13,1 % (Simulation 12,7 %) |
+| H3 | Exakt auf kleinen Gittern stimmen Blockaden und Absorptionswahrscheinlichkeit der Kette mit der Simulation überein | ✅ 3 × 3: 892 von 1680 Belegungen blockiert, P(zufrieden) 13,1 % (Simulation 12,7 %) |
 | H4 | Mehr freie Flächen erhöhen die Entmischung; ohne freie Fläche blockiert das Gebiet | ✅ 76,0 % → 84,9 % (98 % → 50 % belegt); bei 98 % blockieren 5 von 12 |
 | H5 | Größerer Radius und kürzere Zugweite verändern das Ergebnis | ⚠ Radius 2 senkt den Index bei τ = 30 % (59,6 % gegen 75,7 %), hebt ihn bei 40 % und 50 % etwas (1 bis 3 Prozentpunkte); bei 60 % blockieren in beiden Radien einzelne Läufe, ein Unterschied ist nicht gesichert; „nächste“ entmischt weniger |
 | H6 | Der Entmischungsindex ist bis auf eine Konstante die Modularität der Typen-Partition | ⚠ Der Anteil gleichartiger Kanten ja: Abweichung höchstens 0,001 (Orakel: gleich nach der Formel auf 110 Belegungen); der Entmischungsindex liegt 0,1 bis 1,5 Prozentpunkte daneben |

@@ -351,7 +351,7 @@ $$Q = e_{\text{in}} - \sum_{k \in \{A, B\}} \left( \frac{D_k}{2m} \right)^2$$
 
 Sind die Gradsummen etwa gleich, ist $Q \approx e_{\text{in}} - \tfrac{1}{2}$; der Entmischungsindex und die Modularität messen dasselbe bis auf diese Konstante und die Gewichtung der Betriebe.
 
-**Exakte Kette.** Auf einem kleinen Gitter ist jede Belegung ein Zustand. Mit der Übergangsmatrix $Q_T$ zwischen den nicht absorbierenden Zuständen und den Übergängen $R$ in die absorbierenden Zustände („alle zufrieden“, „blockiert“) sind die Endwahrscheinlichkeiten
+**Exakte Kette.** Auf einem kleinen Gitter ist jede Belegung ein Zustand. Mit der Übergangsmatrix $Q_T$ zwischen den nicht absorbierenden Zuständen und den Übergängen $R$ in die absorbierenden Zustände („alle zufrieden“, „blockiert“) sind die Absorptionswahrscheinlichkeiten
 
 $$B = (I - Q_T)^{-1} R$$
 
