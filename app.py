@@ -105,7 +105,7 @@ st.markdown(
     """
 Eine von mehreren Demos zur Netzwerkanalyse, die vierte und letzte, in der sich Betriebe an ihre Nachbarn anpassen: in den Demos zu Meinungsbildung, Voter-Modell und begrenztem Vertrauen ändern die Betriebe ihre Meinung, hier ändern sie **ihren Standort**. Zwei Betriebstypen (zum Beispiel Kühl- und Trockenfracht) sitzen in einem Gewerbegebiet; ein Betrieb zieht um, wenn ihm zu wenige Nachbarn vom eigenen Typ sind. Das Nachbarschaftsnetz ist damit nicht vorgegeben, sondern **entsteht aus dem Verhalten** (anders als in der Demo zu begrenztem Vertrauen, wo das Netz fest war).
 
-Die Kernfrage: **Wie stark entmischt das Gebiet, und endet das überhaupt?** Der Hook: schon eine **milde Vorliebe** (Schwelle τ = 30 %: ein Betrieb will mindestens 30 % seiner Nachbarn vom eigenen Typ, im Gitter mit 8 Nachbarn also mindestens drei) entmischt das Gebiet stark. Ob die Umzüge zur Ruhe kommen, hängt dagegen an der **Zugregel**: wer nur auf eine Fläche zieht, auf der er zufrieden wäre, **blockiert** bei hoher Schwelle, wer auf eine beliebige freie Fläche zieht, endet. Dazu: freie Flächen verstärken die Entmischung, und der Anteil gleichartiger Kanten ist bis auf eine Konstante die **Modularität** der Typen-Partition aus der Blockmodell-Demo (der Entmischungsindex liegt nahe daran). Alle Ergebnisse sind **Modellbefunde** über Betriebe als Punkte mit gleicher Schwelle, keine Aussagen über Städte oder Bevölkerung.
+Die Kernfrage: **Wie stark entmischt das Gebiet, und endet das überhaupt?** Der Hook: schon eine **milde Vorliebe** (Schwelle τ = 30 %: ein Betrieb will mindestens 30 % seiner Nachbarn vom eigenen Typ, im Gitter mit 8 Nachbarn also mindestens drei) entmischt das Gebiet stark. Ob die Umzüge zur Ruhe kommen, hängt dagegen an der **Zugregel**: wer nur auf eine Fläche zieht, auf der er zufrieden wäre, **blockiert** bei hoher Schwelle; wer auf eine beliebige freie Fläche zieht, endet in der Messung (Gitter 30 × 30, 90 % belegt, 12 Starts) bis τ = 70 % in allen Läufen und bei 80 % in keinem. Dazu: freie Flächen verstärken die Entmischung, und der Anteil gleichartiger Kanten ist bis auf eine Konstante die **Modularität** der Typen-Partition aus der Blockmodell-Demo (der Entmischungsindex liegt nahe daran). Alle Ergebnisse sind **Modellbefunde** über Betriebe als Punkte mit gleicher Schwelle, keine Aussagen über Städte oder Bevölkerung.
 
 Weiter unten: vier Experimente (**🔬**), der Abschnitt **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
 """
@@ -366,8 +366,7 @@ Die Demo mittelt über den gleichverteilten Start.
 $$\mathrm{NMI}(X, Y) = \frac{I(X; Y)}{\tfrac{1}{2}\bigl(H(X) + H(Y)\bigr)}$$
 
 **Literatur.**
-- Schelling, T. C. (1971): *Dynamic Models of Segregation.* Journal of Mathematical Sociology 1(2), 143–186.
-- Vinković, D., Kirman, A. (2006): *A physical analogue of the Schelling model.* Proceedings of the National Academy of Sciences 103(51), 19261–19265.
+- Schelling, T. C. (1971): *Dynamic Models of Segregation.* Journal of Mathematical Sociology 1(2), 143–186 (zitiert nach Gauvin u. a. 2009).
 - Gauvin, L., Vannimenus, J., Nadal, J.-P. (2009): *Phase diagram of a Schelling segregation model.* European Physical Journal B 70, 293–304.
 - Newman, M. E. J., Girvan, M. (2004): *Finding and evaluating community structure in networks.* Physical Review E 69, 026113.
         """
