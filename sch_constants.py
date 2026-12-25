@@ -15,7 +15,7 @@ C_MEANING = {
     T_GRID: "ohne Wirkung: im Gitter bestimmt der Radius die Nachbarn",
     T_RANDOM: "mittlerer Grad des Zufallsnetzes",
     T_POWER: "mittlerer Grad (Gradfolge mit Potenzgesetz-Exponent 2,5, Konfigurationsmodell)",
-    T_BA: "zwei Kanten je neuem Knoten, also m = c / 2 gerundet (jeder Knoten hat mindestens m Nachbarn)",
+    T_BA: "jeder neue Knoten bringt m = c / 2 Kanten (gerundet; bei c = 8 also 4); jeder Knoten hat mindestens m Nachbarn",
     T_COMMUNITIES: "mittlerer Grad; 80 % der Kanten bleiben im eigenen Verbund (6 Verbünde, die Gewerbeparks)",
     T_RING: "Nachbarn auf dem Ring (c gerade gerundet), dazu Abkürzungen mit 5 % je Ringkante",
 }
